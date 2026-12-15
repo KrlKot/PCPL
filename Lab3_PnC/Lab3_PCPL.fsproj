@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Task12.fs" />
+    <Compile Include="Task11.fs" />
+    <Compile Include="Task10.fs" />
+    <Compile Include="Task1.fs" />
+    <Compile Include="Task2_3.fs" />
+    <Compile Include="Task6.fs" />
+    <Compile Include="Task7.fs" />
+    <Compile Include="Task5.fs" />
+    <Compile Include="Task4.fs" />
+    <Compile Include="Task9.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>

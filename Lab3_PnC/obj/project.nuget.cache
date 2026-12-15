@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ab7U3xzRPMk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Kiril\\source\\repos\\Lab3_PnC\\Lab3_PCPL.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kiril\\.nuget\\packages\\fsharp.core\\10.1.302\\fsharp.core.10.1.302.nupkg.sha512"
+  ],
+  "logs": []
+}

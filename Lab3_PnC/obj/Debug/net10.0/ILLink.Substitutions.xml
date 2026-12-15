@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="Lab3_PCPL">
+    <resource name="FSharpSignatureData.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpOptimizationData.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.Lab3_PCPL" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.Lab3_PCPL" action="remove"></resource>
+  </assembly>
+</linker>
