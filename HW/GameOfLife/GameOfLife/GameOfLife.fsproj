@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>GameOfLife</RootNamespace>
+    <AssemblyName>GameOfLifeFSharp</AssemblyName>
+  </PropertyGroup>
+
+  <!-- ВАЖНО: в F# порядок файлов в проекте = порядок компиляции.
+       Файлы должны идти строго сверху вниз по зависимостям. -->
+  <ItemGroup>
+    <Compile Include="Core\Grid.fs" />
+    <Compile Include="Core\Rules.fs" />
+    <Compile Include="Core\Fsm.fs" />
+    <Compile Include="Engine\SimulationEngine.fs" />
+    <Compile Include="Gui\MainWindow.fs" />
+    <Compile Include="Gui\App.fs" />
+  </ItemGroup>
+
+</Project>

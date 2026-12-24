@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="GameOfLifeFSharp">
+    <resource name="FSharpSignatureData.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationData.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.GameOfLifeFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.GameOfLifeFSharp" action="remove"></resource>
+  </assembly>
+</linker>
